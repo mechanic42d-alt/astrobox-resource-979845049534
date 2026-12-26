@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979845049534",
+    "restype": "watchface",
+    "name": "雾灯·圣诞树",
+    "description": "银色星顶与两层磨砂灯罩组成一棵圣诞树。暖光映出上下两行深色时间数字，底座下方显示日期和剩余电量。\n\n上层灯罩显示小时，下层灯罩显示分钟。日期按月、日排列，电池图标内显示电量百分比。开启系统息屏显示后，可查看时间与圣诞树线稿。",
+    "preview": [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.1",
+      "file_name": "downloads/band10.mwz",
+      "versionCode": 65537
+    },
+    "xmb10nfc": {
+      "version": "1.0.1",
+      "file_name": "downloads/band10-xmb10nfc.mwz",
+      "versionCode": 65537
+    },
+    "xmb11": {
+      "version": "1.0.1",
+      "file_name": "downloads/band11.mwz",
+      "versionCode": 65537
+    },
+    "xmb11nfc": {
+      "version": "1.0.1",
+      "file_name": "downloads/band11-xmb11nfc.mwz",
+      "versionCode": 65537
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
